@@ -1,27 +1,25 @@
 # Deployment and launch
 
-> Fill the lines marked **[STUDENT]** after you upload the site and tag the release. Only write what really happened.
-
 ## Hosting platforms (all must use HTTPS)
 - Hosting: InfinityFree, free plan, free subdomain on freedev.app (HTTPS)
 - Source: GitHub public repository https://github.com/azamat06bekes/tsis01-24B031003 (HTTPS)
 - No domain or hosting was purchased.
 
 ## Public URL
-**[STUDENT]** https://24b031003.freedev.app (replace if you chose another name)
+https://24b031003.freedev.app
 
 ## Release tag
-v1.0 — **[STUDENT]** final commit SHA: (output of `git rev-parse v1.0`)
+v1.0. The final commit SHA is the output of `git rev-parse v1.0` and is entered in the submission form (a commit cannot contain its own SHA).
 
 ## Launch date
-**[STUDENT]** date of upload
+2026-12-03 (site uploaded to InfinityFree htdocs through the File Manager, Zip & Extract).
 
 ## Screenshots
 Local screenshots already stored: docs/evidence/t01_ru_desktop.png, t02_kk_desktop.png, t03_en_desktop.png, t09_*_mobile375.png, t21_en_desktop_full.png, t22_pixel5_ru.png.
-**[STUDENT]** add screenshots of the hosted site (docs/evidence/deployed_*.png) in all three languages on desktop and phone.
+Hosted-site screenshots: docs/evidence/deployed_desktop_ru.png (desktop, RU) and docs/evidence/deployed_phone_*.jpg (phone, taken by another person: KK, RU and EN home pages, KK and RU education, KK and RU subjects, KK and RU projects, and the HTTPS padlock). The EN and KK pages are shown on phone only; no desktop screenshots of KK and EN were taken on the hosted site.
 
 ## Checks on hosted site
-**[STUDENT]** record the result of T-25, T-26 and T-27 in docs/tests.csv and summarise here: HTTPS padlock, three languages, Kazakh letters, navigation, mobile layout, no missing files.
+T-25 PASS (HTTPS, secure connection shown on the phone). T-26 PASS (a friend opened the site on his phone and switched all three languages; he sent screenshots and gave no other comments). T-27 PASS (Kazakh and Russian letters display correctly). Navigation was checked on desktop only by the author; mobile layout was seen in the friend's screenshots (no sideways scrolling visible). Not tested on hosted site: Firefox and Safari.
 
 ## Hosting limitations
 InfinityFree free hosting can show short outages and its own status notices; the site is static, so nothing on the page depends on a server. The free certificate can take some minutes to become active after the account is created.
