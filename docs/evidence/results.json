@@ -1,0 +1,242 @@
+[
+ {
+  "test_id": "T-01",
+  "ac_id": "AC-01",
+  "category": "language",
+  "steps": "Open home, click RU",
+  "expected": "html lang=ru, Russian text",
+  "actual": "lang=ru, Russian headings",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-02",
+  "ac_id": "AC-02",
+  "category": "language",
+  "steps": "Open home, click KK",
+  "expected": "html lang=kk, Kazakh text with ә ғ қ ң ө ү",
+  "actual": "lang=kk, Kazakh letters rendered",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-03",
+  "ac_id": "AC-03",
+  "category": "language",
+  "steps": "Click RU then EN",
+  "expected": "html lang=en, English text",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-04",
+  "ac_id": "AC-04",
+  "category": "metadata",
+  "steps": "Switch each language, read title and meta description",
+  "expected": "Distinct meaningful title and description per language",
+  "actual": "3 distinct titles and descriptions",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-05",
+  "ac_id": "AC-05",
+  "category": "content",
+  "steps": "Open Education section (EN)",
+  "expected": "KBTU, major, school, year shown",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-06",
+  "ac_id": "AC-06",
+  "category": "content",
+  "steps": "Count subject cards in all languages",
+  "expected": "6 cards, translated",
+  "actual": "6 subject cards in each language",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-07",
+  "ac_id": "AC-07",
+  "category": "content",
+  "steps": "Inspect Contact section",
+  "expected": "mailto link and GitHub https link",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-08",
+  "ac_id": "AC-08",
+  "category": "privacy",
+  "steps": "Scan visible text in all languages for phone/address",
+  "expected": "No phone, address",
+  "actual": "no phone or address patterns in kk/ru/en",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-09",
+  "ac_id": "AC-09",
+  "category": "responsive",
+  "steps": "Open at 375px in each language, compare scrollWidth",
+  "expected": "No horizontal scroll",
+  "actual": "kk:375<=375; ru:375<=375; en:375<=375",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-10",
+  "ac_id": "AC-10",
+  "category": "navigation",
+  "steps": "375px: open menu, tap Contact",
+  "expected": "Menu opens, navigates, closes",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-11",
+  "ac_id": "AC-11",
+  "category": "accessibility",
+  "steps": "Check img alt in each language and image loaded",
+  "expected": "Non-empty alt per language",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-12",
+  "ac_id": "AC-12",
+  "category": "structure",
+  "steps": "Look for 8 data-section markers",
+  "expected": "All 8 present once",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-13",
+  "ac_id": "AC-13",
+  "category": "content",
+  "steps": "Read Privacy section in all languages",
+  "expected": "Statement present in 3 languages",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-14",
+  "ac_id": "AC-14",
+  "category": "accessibility",
+  "steps": "Press Tab from page start",
+  "expected": "Skip link first; language buttons keyboard-reachable",
+  "actual": "skip link first, then lang-kk/ru/en reachable by Tab",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-15",
+  "ac_id": "",
+  "category": "security",
+  "steps": "Record all network requests on load",
+  "expected": "No third-party or insecure assets",
+  "actual": "5 requests, all same-origin",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-16",
+  "ac_id": "",
+  "category": "security",
+  "steps": "Grep source for http:// URLs",
+  "expected": "No insecure URLs (SVG namespace excluded)",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-17",
+  "ac_id": "",
+  "category": "language",
+  "steps": "Compare translation keys across kk/ru/en",
+  "expected": "No missing or empty translations",
+  "actual": "73 keys complete in 3 languages",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-18",
+  "ac_id": "",
+  "category": "language",
+  "steps": "Choose RU, reload page",
+  "expected": "Language persists",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-19",
+  "ac_id": "",
+  "category": "error handling",
+  "steps": "Block localStorage, switch to KK",
+  "expected": "Site still works, no JS errors",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-20",
+  "ac_id": "",
+  "category": "links",
+  "steps": "Check every link target",
+  "expected": "Anchors resolve; external links are https/mailto",
+  "actual": "15 links valid",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-21",
+  "ac_id": "",
+  "category": "responsive",
+  "steps": "Open at 1280px",
+  "expected": "No horizontal scroll",
+  "actual": "as expected",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-22",
+  "ac_id": "",
+  "category": "browser compatibility",
+  "steps": "Chromium with Pixel 5 mobile emulation: switch to RU",
+  "expected": "Works, no horizontal scroll",
+  "actual": "Chromium, Pixel 5 emulation (Firefox/Safari not available here)",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-23",
+  "ac_id": "",
+  "category": "error handling",
+  "steps": "Disable JavaScript, open home",
+  "expected": "English fallback content still readable",
+  "actual": "JS disabled: English fallback content visible",
+  "result": "PASS",
+  "date": "2026-12-03"
+ },
+ {
+  "test_id": "T-24",
+  "ac_id": "",
+  "category": "security",
+  "steps": "Load page with CSP meta, read console",
+  "expected": "CSP present and not violated",
+  "actual": "CSP meta present, no CSP violations in console",
+  "result": "PASS",
+  "date": "2026-12-03"
+ }
+]
