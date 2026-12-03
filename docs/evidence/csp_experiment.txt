@@ -1,0 +1,17 @@
+# Draft 1 of reviewer suggestion R-03: CSP default-src 'none' (no other directives)
+# Result: scripts, CSS and images are all blocked -> site unusable
+T-01 FAIL AssertionError()
+T-02 FAIL AssertionError()
+T-04 FAIL AssertionError()
+T-06 FAIL AssertionError()
+T-10 FAIL AssertionError()
+T-11 FAIL AssertionError()
+T-13 FAIL AssertionError()
+T-18 FAIL AssertionError()
+T-19 FAIL []
+T-22 FAIL AssertionError()
+T-23 FAIL Locator.text_content: Timeout 30000ms exceeded.
+T-24 FAIL AssertionError()
+TOTAL 24 PASS 12
+--- corrected version:
+TOTAL 24 PASS 24
