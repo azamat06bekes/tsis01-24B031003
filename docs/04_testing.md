@@ -34,22 +34,22 @@
 | T-22 | - | browser compatibility | Chromium with Pixel 5 mobile emulation: switch to RU | PASS |
 | T-23 | - | error handling | Disable JavaScript, open home | PASS |
 | T-24 | - | security | Load page with CSP meta, read console | PASS |
-| T-25 | - | deployed site | Open the public HTTPS URL in a browser; check padlock and all assets | pending (student) |
-| T-26 | AC-09 | manual user test | Another person opens the deployed site on a phone and switches KK, RU, EN | pending (student) |
-| T-27 | AC-02 | deployed site | On the deployed site check Kazakh and Russian letters render correctly | pending (student) |
+| T-25 | - | deployed site | Open the public HTTPS URL in a browser; check padlock and all assets | PASS |
+| T-26 | AC-09 | manual user test | Another person opens the deployed site on a phone and switches KK, RU, EN | PASS |
+| T-27 | AC-02 | deployed site | On the deployed site check Kazakh and Russian letters render correctly | PASS |
 
 ## Requirements traceability (acceptance criterion → test → result)
 | AC | User story | Tests | Results |
 | --- | --- | --- | --- |
 | AC-01 | US-01 | T-01 | T-01=PASS |
-| AC-02 | US-02 | T-02, T-27 | T-02=PASS, T-27=pending |
+| AC-02 | US-02 | T-02, T-27 | T-02=PASS, T-27=PASS |
 | AC-03 | US-03 | T-03 | T-03=PASS |
 | AC-04 | US-03 | T-04 | T-04=PASS |
 | AC-05 | US-04 | T-05 | T-05=PASS |
 | AC-06 | US-04 | T-06 | T-06=PASS |
 | AC-07 | US-05 | T-07 | T-07=PASS |
 | AC-08 | US-05 | T-08 | T-08=PASS |
-| AC-09 | US-06 | T-09, T-26 | T-09=PASS, T-26=pending |
+| AC-09 | US-06 | T-09, T-26 | T-09=PASS, T-26=PASS |
 | AC-10 | US-06 | T-10 | T-10=PASS |
 | AC-11 | US-07 | T-11 | T-11=PASS |
 | AC-12 | US-04 | T-12 | T-12=PASS |
@@ -64,7 +64,7 @@
 | 3 | First CSP draft (`default-src 'none'`) blocked scripts, CSS and images; 12 of 24 checks failed | Automated run, docs/evidence/csp_experiment.txt | CSP rewritten with explicit `'self'` directives; 24 of 24 pass |
 
 ## Manual user test with another person
-**To be filled by the student after the deployed site is tested.** Write who tested (e.g. "a family member"), device and browser, date, what they did in each language, what they found and what you fixed. Then copy the result into rows T-25, T-26 and T-27 of docs/tests.csv. Do not write anything that did not happen.
+**Tester:** a friend of the author (not the author). **Date:** 2026-12-03. **Device:** Android phone, Chrome. **What he did:** opened https://24b031003.freedev.app, switched KK, RU and EN, scrolled the home, education, subjects and projects sections, and sent 10 screenshots (docs/evidence/deployed_phone_*.jpg). **What he found:** he reported no problems; he gave no spoken or written comments about the site. **Observed from the screenshots:** all three languages display, Kazakh and Russian letters are correct, no sideways scrolling, the connection is shown as secure. **Fixes needed:** none. Limitation of this test: the friend did not test forms (the site has none) or other browsers. Results are recorded in rows T-25, T-26 and T-27 of docs/tests.csv.
 
 ## Security and dependability review
 | Area | Status |
