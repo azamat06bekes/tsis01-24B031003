@@ -60,7 +60,7 @@ def md(text, base):
         out.append(Paragraph(inl(l),S["body"])); i+=1
     return out
 def footer(c,d):
-    c.saveState(); c.setFont("DV",7); c.setFillColor(colors.grey); c.drawString(18*mm,10*mm,"TSIS #01 · Azamat Bekesov · 24B03003"); c.drawRightString(A4[0]-18*mm,10*mm,f"Page {d.page}"); c.restoreState()
+    c.saveState(); c.setFont("DV",7); c.setFillColor(colors.grey); c.drawString(18*mm,10*mm,"TSIS #01 · Azamat Bekesov · 24B031003"); c.drawRightString(A4[0]-18*mm,10*mm,f"Page {d.page}"); c.restoreState()
 def build(path,story):
     SimpleDocTemplate(path,pagesize=A4,leftMargin=18*mm,rightMargin=18*mm,topMargin=16*mm,bottomMargin=16*mm,title="TSIS #01 – Azamat Bekesov",author="Azamat Bekesov").build(story,onFirstPage=footer,onLaterPages=footer)
 def read(p): return open(os.path.join(ROOT,p),encoding="utf-8").read()

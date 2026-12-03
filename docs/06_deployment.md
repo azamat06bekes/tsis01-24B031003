@@ -4,11 +4,11 @@
 
 ## Hosting platforms (all must use HTTPS)
 - Hosting: InfinityFree, free plan, free subdomain on freedev.app (HTTPS)
-- Source: GitHub public repository https://github.com/azamat06bekes/tsis01-24B03003 (HTTPS)
+- Source: GitHub public repository https://github.com/azamat06bekes/tsis01-24B031003 (HTTPS)
 - No domain or hosting was purchased.
 
 ## Public URL
-**[STUDENT]** https://24b03003.freedev.app (replace if you chose another name)
+**[STUDENT]** https://24b031003.freedev.app (replace if you chose another name)
 
 ## Release tag
 v1.0 — **[STUDENT]** final commit SHA: (output of `git rev-parse v1.0`)

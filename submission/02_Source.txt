@@ -1,2 +1,2 @@
-Repository: https://github.com/azamat06bekes/tsis01-24B03003
+Repository: https://github.com/azamat06bekes/tsis01-24B031003
 Vibe platform project: none (built with Claude, claude.ai chat; no vibe-coding platform project exists for this repository)

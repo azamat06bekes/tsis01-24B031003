@@ -1,11 +1,11 @@
 # TSIS #01 personal website
 
 ## Student
-Azamat Bekesov (Бекесов Азамат), Student ID 24B03003, group: Thursday 16:00–17:00. KBTU, Computer Engineering and Software.
+Azamat Bekesov (Бекесов Азамат), Student ID 24B031003, group: Thursday 16:00–17:00. KBTU, Computer Engineering and Software.
 
 ## Links
-- Website: https://24b03003.freedev.app (confirm in submission.json)
-- Repository: https://github.com/azamat06bekes/tsis01-24B03003
+- Website: https://24b031003.freedev.app (confirm in submission.json)
+- Repository: https://github.com/azamat06bekes/tsis01-24B031003
 - Release tag: v1.0
 
 ## Scope

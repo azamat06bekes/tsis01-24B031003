@@ -26,7 +26,7 @@ All 73 text strings exist in all three languages (check T-17). Text lives in `sr
 | Future plans | public | Short summary only, student chose not to give details |
 | Email address | public | Student's own choice as the contact method |
 | GitHub profile | public | |
-| Student ID 24B03003 | private on the site | Appears only in repository name as required by the course |
+| Student ID 24B031003 | private on the site | Appears only in repository name as required by the course |
 | Phone number, home address | omitted | Never published |
 | Grades, GPA values, documents, certificates | omitted | Student cannot document awards, so none are claimed |
 | Information or photos of other people | omitted | None used; the tester is not named |
