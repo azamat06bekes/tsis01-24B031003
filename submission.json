@@ -1,0 +1,22 @@
+{
+  "student_id": "24B03003",
+  "full_name": "Бекесов Азамат (Bekesov Azamat)",
+  "group": "Thursday 16:00-17:00",
+  "site_url": "https://24b03003.freedev.app",
+  "repo_url": "https://github.com/azamat06bekes/tsis01-24B03003",
+  "release_tag": "v1.0",
+  "vibe_platform": "Claude (Anthropic, claude.ai chat)",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Tested locally in Chromium only; Firefox and Safari not tested",
+    "Language switching needs JavaScript; without it only English text is shown",
+    "No achievements are published because they cannot be documented",
+    "Free InfinityFree hosting may have short outages"
+  ]
+}

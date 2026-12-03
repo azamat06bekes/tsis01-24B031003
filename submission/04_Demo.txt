@@ -1,0 +1,4 @@
+URL: https://24b03003.freedev.app
+Commit: v1.0
+Test credentials: not required (the site has no login)
+Known limitations: tested locally in Chromium only; language switching needs JavaScript (without it only English is shown); no achievements published; free hosting may have short outages.
