@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="980" viewBox="0 0 375 980" font-family="DejaVu Sans,Arial,sans-serif" font-size="14">
+<rect width="375" height="980" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="10" y="10" width="355" height="44" fill="#e8f1ff" stroke="#555"/><text x="18" y="37.0" fill="#222">AB Azamat  [KK][RU][EN] [≡]</text>
+<rect x="10" y="64" width="355" height="200" fill="#f2f2f2" stroke="#555"/><text x="18" y="169.0" fill="#222">Photo (circle) + name, role, intro, buttons</text>
+<rect x="10" y="274" width="355" height="56" fill="#f2f2f2" stroke="#555"/><text x="18" y="307.0" fill="#222">Education</text>
+<rect x="10" y="340" width="355" height="56" fill="#f2f2f2" stroke="#555"/><text x="18" y="373.0" fill="#222">Completed subjects (cards, 1 column)</text>
+<rect x="10" y="406" width="355" height="56" fill="#f2f2f2" stroke="#555"/><text x="18" y="439.0" fill="#222">Hobbies and activities</text>
+<rect x="10" y="472" width="355" height="56" fill="#f2f2f2" stroke="#555"/><text x="18" y="505.0" fill="#222">Projects</text>
+<rect x="10" y="538" width="355" height="56" fill="#f2f2f2" stroke="#555"/><text x="18" y="571.0" fill="#222">Future plans</text>
+<rect x="10" y="604" width="355" height="56" fill="#f2f2f2" stroke="#555"/><text x="18" y="637.0" fill="#222">Contact</text>
+<rect x="10" y="670" width="355" height="56" fill="#f2f2f2" stroke="#555"/><text x="18" y="703.0" fill="#222">Privacy statement</text>
+<rect x="10" y="736" width="355" height="36" fill="#f2f2f2" stroke="#555"/><text x="18" y="759.0" fill="#222">Footer</text>
+</svg>

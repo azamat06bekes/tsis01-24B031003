@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1110" viewBox="0 0 1000 1110" font-family="DejaVu Sans,Arial,sans-serif" font-size="14">
+<rect width="1000" height="1110" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="20" y="12" width="960" height="48" fill="#e8f1ff" stroke="#555"/><text x="28" y="41.0" fill="#222">Azamat Bekesov            Home Education Subjects Activities Projects Plans Contact Privacy      [KK][RU][EN]</text>
+<rect x="20" y="72" width="240" height="240" fill="#f2f2f2" stroke="#555"/><text x="28" y="197.0" fill="#222">Photo (circle)</text>
+<rect x="280" y="72" width="700" height="240" fill="#f2f2f2" stroke="#555"/><text x="288" y="197.0" fill="#222">Name, role, intro text, buttons: Get in touch / My education</text>
+<rect x="20" y="324" width="960" height="90" fill="#f2f2f2" stroke="#555"/><text x="28" y="374.0" fill="#222">Education: 4 fact boxes (university, major, enrolled, school)</text>
+<rect x="20" y="426" width="960" height="150" fill="#f2f2f2" stroke="#555"/><text x="28" y="506.0" fill="#222">Completed subjects: 3 x 2 card grid</text>
+<rect x="20" y="588" width="470.0" height="100" fill="#f2f2f2" stroke="#555"/><text x="28" y="643.0" fill="#222">Hobbies: chess</text>
+<rect x="510.0" y="588" width="470.0" height="100" fill="#f2f2f2" stroke="#555"/><text x="518.0" y="643.0" fill="#222">Hobbies: table tennis</text>
+<rect x="20" y="700" width="470.0" height="100" fill="#f2f2f2" stroke="#555"/><text x="28" y="755.0" fill="#222">Project: this website</text>
+<rect x="510.0" y="700" width="470.0" height="100" fill="#f2f2f2" stroke="#555"/><text x="518.0" y="755.0" fill="#222">Project: learning app (planned)</text>
+<rect x="20" y="812" width="960" height="70" fill="#f2f2f2" stroke="#555"/><text x="28" y="852.0" fill="#222">Future plans: 2 cards</text>
+<rect x="20" y="894" width="960" height="70" fill="#f2f2f2" stroke="#555"/><text x="28" y="934.0" fill="#222">Contact: email, GitHub</text>
+<rect x="20" y="976" width="960" height="70" fill="#f2f2f2" stroke="#555"/><text x="28" y="1016.0" fill="#222">Privacy statement</text>
+<rect x="20" y="1058" width="960" height="30" fill="#f2f2f2" stroke="#555"/><text x="28" y="1078.0" fill="#222">Footer</text>
+</svg>

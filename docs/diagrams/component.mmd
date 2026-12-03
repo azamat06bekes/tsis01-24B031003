@@ -1,0 +1,30 @@
+classDiagram
+  class IndexHtml {
+    +sections data-section x8
+    +buttons data-testid lang-kk lang-ru lang-en
+    +menu button data-testid menu
+  }
+  class AppJs {
+    +pickInitial() string
+    +setLang(lang) void
+    +toggleMenu() void
+  }
+  class I18nJs {
+    +kk : strings
+    +ru : strings
+    +en : strings
+  }
+  class StyleCss {
+    +theme variables light dark
+    +responsive rules 700px
+    +reduced motion
+  }
+  class Assets {
+    +photo.jpg
+    +favicon.svg
+  }
+  IndexHtml --> AppJs : loads
+  IndexHtml --> StyleCss : styled by
+  IndexHtml --> Assets : shows
+  AppJs --> I18nJs : reads
+  AppJs --> IndexHtml : updates DOM

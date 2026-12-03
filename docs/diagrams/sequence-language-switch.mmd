@@ -1,0 +1,17 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (index.html)
+  participant A as app.js
+  participant D as i18n.js (I18N)
+  participant S as localStorage
+  V->>B: Open page
+  B->>A: load
+  A->>A: read ?lang, else stored value, else browser language, else en
+  A->>D: get strings for chosen language
+  A->>B: set html lang, text, alt, title, meta description
+  V->>B: Click RU button (data-testid=lang-ru)
+  B->>A: click event
+  A->>D: get Russian strings
+  A->>B: update all data-i18n elements, aria-pressed
+  A->>S: save lang=ru (try/catch)
+  A->>B: replaceState ?lang=ru
