@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Azamat Bekesov — KBTU Student | Personal Website</title>
+<meta name="description" content="Personal website of Azamat Bekesov, Computer Engineering and Software student at KBTU. Available in Kazakh, Russian and English.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<noscript>
+  <p class="note noscript">Language switching needs JavaScript. / Тілді ауыстыру үшін JavaScript қажет. / Для переключения языка нужен JavaScript.</p>
+</noscript>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#intro" data-i18n="intro_name">Azamat Bekesov</a>
+    <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang_aria">
+      <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false" lang="kk">KK</button>
+      <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+      <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true" lang="en">EN</button>
+    </div>
+    <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i18n-aria="menu_label">
+      <span aria-hidden="true">☰</span>
+    </button>
+  </div>
+  <nav id="nav" class="nav" aria-label="Main navigation" data-i18n-aria="nav_aria">
+    <a href="#intro" data-i18n="nav_intro">Home</a>
+    <a href="#education" data-i18n="nav_education">Education</a>
+    <a href="#subjects" data-i18n="nav_subjects">Subjects</a>
+    <a href="#activities" data-i18n="nav_activities">Activities</a>
+    <a href="#projects" data-i18n="nav_projects">Projects</a>
+    <a href="#plans" data-i18n="nav_plans">Plans</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="intro" class="hero reveal" data-section="intro" aria-labelledby="intro-h">
+    <img class="photo" src="assets/photo.jpg" width="240" height="240" alt="Portrait of Azamat Bekesov standing in front of a large columned building" data-i18n-alt="photo_alt">
+    <div class="hero-text">
+      <p class="kicker" data-i18n="intro_kicker">Hello, I'm</p>
+      <h1 id="intro-h" data-i18n="intro_name">Azamat Bekesov</h1>
+      <p class="role" data-i18n="intro_role">Computer Engineering and Software student at KBTU</p>
+      <p class="lead" data-i18n="intro_lead">I study at the Kazakh-British Technical University (KBTU) since 2024. I enjoy programming, chess and table tennis, and I plan to build an app that helps pupils and students learn.</p>
+      <p class="cta">
+        <a class="btn" href="#contact" data-i18n="intro_cta1">Get in touch</a>
+        <a class="btn ghost" href="#education" data-i18n="intro_cta2">My education</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="education" class="reveal" data-section="education" aria-labelledby="edu-h">
+    <h2 id="edu-h" data-i18n="edu_title">Education</h2>
+    <dl class="facts">
+      <div><dt data-i18n="edu_uni_label">University</dt><dd data-i18n="edu_uni">Kazakh-British Technical University (KBTU)</dd></div>
+      <div><dt data-i18n="edu_major_label">Major</dt><dd data-i18n="edu_major">Computer Engineering and Software</dd></div>
+      <div><dt data-i18n="edu_year_label">Enrolled</dt><dd>2024</dd></div>
+      <div><dt data-i18n="edu_school_label">Previous school</dt><dd data-i18n="edu_school">Al-Farabi Kazakh Lyceum, Aktau</dd></div>
+    </dl>
+  </section>
+
+  <section id="subjects" class="reveal" data-section="subjects" aria-labelledby="sub-h">
+    <h2 id="sub-h" data-i18n="sub_title">Completed subjects</h2>
+    <p class="muted" data-i18n="sub_intro">Selected courses I have completed at KBTU.</p>
+    <ul class="cards">
+      <li><h3 data-i18n="sub_oop_t">Object-Oriented Programming (OOP)</h3><p data-i18n="sub_oop_d">Fundamentals of object-oriented programming.</p></li>
+      <li><h3 data-i18n="sub_pp1_t">Programming Principles 1</h3><p data-i18n="sub_pp1_d">First part of the programming principles course.</p></li>
+      <li><h3 data-i18n="sub_pp2_t">Programming Principles 2</h3><p data-i18n="sub_pp2_d">Second part of the programming principles course.</p></li>
+      <li><h3 data-i18n="sub_ict_t">Information and Communication Technologies (ICT)</h3><p data-i18n="sub_ict_d">First-year course on information and communication technologies.</p></li>
+      <li><h3 data-i18n="sub_os_t">Operating Systems and System Programming</h3><p data-i18n="sub_os_d">Course on operating systems and system-level programming.</p></li>
+      <li><h3 data-i18n="sub_web_t">Web Development</h3><p data-i18n="sub_web_d">Building web pages and web applications.</p></li>
+    </ul>
+  </section>
+
+  <section id="activities" class="reveal" data-section="activities" aria-labelledby="act-h">
+    <h2 id="act-h" data-i18n="act_title">Hobbies and activities</h2>
+    <p class="muted" data-i18n="act_intro">What I do outside lectures.</p>
+    <ul class="cards two">
+      <li><h3 data-i18n="act_chess_t">Chess</h3><p data-i18n="act_chess_d">I enjoy playing chess for fun and to train my thinking.</p></li>
+      <li><h3 data-i18n="act_tt_t">Table tennis</h3><p data-i18n="act_tt_d">I have played table tennis myself and love playing it.</p></li>
+    </ul>
+    <p class="note" data-i18n="act_note">Achievements are not listed: I only publish what I can document.</p>
+  </section>
+
+  <section id="projects" class="reveal" data-section="projects" aria-labelledby="proj-h">
+    <h2 id="proj-h" data-i18n="proj_title">Projects</h2>
+    <p class="muted" data-i18n="proj_intro">Evidence of my skills, with only safe-to-publish links.</p>
+    <ul class="cards two">
+      <li>
+        <h3 data-i18n="proj_site_t">This personal website</h3>
+        <p data-i18n="proj_site_d">A three-language (Kazakh, Russian, English) responsive website built for the Software Engineering course with an AI-assisted workflow; plain HTML, CSS and JavaScript.</p>
+        <p><a href="https://github.com/azamat06bekes/tsis01-24B03003" rel="noopener" data-i18n="proj_site_link">View the source on GitHub</a></p>
+      </li>
+      <li>
+        <h3 data-i18n="proj_app_t">Learning app (planned)</h3>
+        <p data-i18n="proj_app_d">An idea for an app that helps pupils and students master school and university subjects through daily tasks, tests and games.</p>
+        <p><span class="tag" data-i18n="proj_app_tag">Planned</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="plans" class="reveal" data-section="plans" aria-labelledby="plan-h">
+    <h2 id="plan-h" data-i18n="plan_title">Future plans</h2>
+    <ul class="cards two">
+      <li><h3 data-i18n="plan_1_t">Graduate with a strong GPA</h3><p data-i18n="plan_1_d">Finish my studies at KBTU with good results.</p></li>
+      <li><h3 data-i18n="plan_2_t">Build my own app</h3><p data-i18n="plan_2_d">Create an educational app that helps pupils and students learn subjects they find hard at school.</p></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="reveal" data-section="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h" data-i18n="contact_title">Contact</h2>
+    <p data-i18n="contact_intro">The best way to reach me is by email.</p>
+    <ul class="links">
+      <li><span data-i18n="contact_email_label">Email</span>: <a href="mailto:azamatbekesov06@gmail.com">azamatbekesov06@gmail.com</a></li>
+      <li><span data-i18n="contact_github_label">GitHub</span>: <a href="https://github.com/azamat06bekes" rel="noopener">github.com/azamat06bekes</a></li>
+    </ul>
+    <p class="note" data-i18n="contact_note">I do not publish my phone number or home address.</p>
+  </section>
+
+  <section id="privacy" class="reveal" data-section="privacy" aria-labelledby="priv-h">
+    <h2 id="priv-h" data-i18n="privacy_title">Privacy statement</h2>
+    <p data-i18n="privacy_p1">This website does not use cookies, analytics or forms and does not collect personal data about visitors.</p>
+    <p data-i18n="privacy_p2">Your language choice is saved only in your own browser (local storage) so the site opens in the language you chose.</p>
+    <p data-i18n="privacy_p3">I publish only information I am comfortable sharing publicly. The photo is my own.</p>
+  </section>
+</main>
+
+<footer class="site-footer"><p data-i18n="footer">© 2026 Azamat Bekesov. Built for the Software Engineering course, KBTU.</p></footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
