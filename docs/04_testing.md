@@ -37,6 +37,7 @@
 | T-25 | - | deployed site | Open the public HTTPS URL in a browser; check padlock and all assets | PASS |
 | T-26 | AC-09 | manual user test | Another person opens the deployed site on a phone and switches KK, RU, EN | PASS |
 | T-27 | AC-02 | deployed site | On the deployed site check Kazakh and Russian letters render correctly | PASS |
+| T-28 | - | browser compatibility | Open deployed site in Safari on iPhone, switch KK/RU/EN | PASS |
 
 ## Requirements traceability (acceptance criterion → test → result)
 | AC | User story | Tests | Results |
